@@ -1,0 +1,612 @@
+{
+ "ok": true,
+ "status": "analysed configuration",
+ "errors": [],
+ "warnings": [],
+ "info": {
+  "arm_bolt_heights_mm": [
+   278.0,
+   308.0
+  ],
+  "caster_footplate_clearance_mm": 23.3,
+  "caster_paddle_clearance_mm": 8.4,
+  "stability": {
+   "assumptions": {
+    "cg_height_mm": 560.0,
+    "cg_fore_aft_mm": {
+     "sitting": 180.6,
+     "leaning forward": 300.6,
+     "reaching forward": 380.6
+    }
+   },
+   "side_tip_deg": {
+    "sitting": 25.2,
+    "leaning forward": 25.5,
+    "reaching forward": 25.7
+   },
+   "rear_tip_sitting_deg": {
+    "axle 10": 16.9,
+    "axle 40": 14.1,
+    "axle 70": 11.2,
+    "axle 100": 8.2
+   },
+   "forward_margin_reaching_deg": 33.1,
+   "caster_load_share_sitting_pct": 16,
+   "wheelbase_mm": 675
+  },
+  "overall_width_mm": 642,
+  "seat_to_footplate_mm": 390,
+  "footplate_ground_clearance_mm": 76,
+  "frame_mass_kg": 22.7,
+  "options_mass_kg": {
+   "SEAT": 3.81,
+   "BP": 2.41
+  },
+  "alt_kit_mass_kg": 2.39,
+  "clashes": {}
+ },
+ "params": {
+  "seat_width": 420,
+  "seat_depth": 420,
+  "seat_height_front": 490,
+  "seat_height_rear": 440,
+  "back_height": 360,
+  "recline_default": 10,
+  "footplate_heights": [
+   75,
+   100,
+   125,
+   150
+  ],
+  "footplate_row": 1,
+  "rear_wheel_diameter": 610,
+  "rear_axle_fore_aft": 70,
+  "rear_axle_row": 0,
+  "axle_diameter": 15.9,
+  "caster_kit": "offroad",
+  "caster_size": 8,
+  "caster_crown_measured": null,
+  "caster_trail_measured": null,
+  "caster_outboard": 66,
+  "caster_arm_shift": 0,
+  "barrel_od": 38,
+  "barrel_length": 64,
+  "plate_thickness": 4.0,
+  "slot_clearance": 0.3,
+  "footplate_rib": 20,
+  "user_mass": 100
+ },
+ "design_rev": "D",
+ "schema_version": "1.0.0",
+ "hardware": [
+  {
+   "item": "Axle rod",
+   "spec": "5/8 in cold-rolled round bar, wheel_d-dependent length (\u2248 seat width + 190 mm), threaded 5/8-11 for 40 mm at each end",
+   "qty": 1
+  },
+  {
+   "item": "Axle nuts",
+   "spec": "5/8-11 nylon-insert lock nuts + flat washers",
+   "qty": 2
+  },
+  {
+   "item": "Axle spacers",
+   "spec": "Washers or plate-drop rings, 16.6 mm bore, to fill side plate \u2192 hub (\u2248 45 mm)",
+   "qty": "set"
+  },
+  {
+   "item": "Rear wheels",
+   "spec": "Wheels whose hubs take a 5/8 in (16 mm) axle; quick-release wheelchair hubs do NOT fit without adapters",
+   "qty": 2
+  },
+  {
+   "item": "Casters",
+   "spec": "Standard wheelchair fork casters with stem bearings; size per caster_size",
+   "qty": 2
+  },
+  {
+   "item": "Caster barrels",
+   "spec": "Steel tube, OD = barrel_od, length = barrel_length, bored for the fork's stem bearings",
+   "qty": 2
+  },
+  {
+   "item": "Caster arm bolts",
+   "spec": "M8 \u00d7 25 button head (head inside, next to the legs), washers, nylon-insert nuts outside",
+   "qty": 8
+  },
+  {
+   "item": "Back post bolts",
+   "spec": "M8 bolts + nyloc nuts: pivot, recline and crossbar",
+   "qty": 8
+  },
+  {
+   "item": "Footplate pins",
+   "spec": "5 mm clevis or R-clip pins",
+   "qty": 4
+  },
+  {
+   "item": "Seat and back",
+   "spec": "Sling (wrapped and screwed to the ledges / post flanges), or the optional pans bolted with M6",
+   "qty": "\u2014"
+  }
+ ],
+ "resolved_internal": {
+  "t": 4.0,
+  "SW": 420,
+  "SD": 420,
+  "SFH": 490,
+  "SRH": 440,
+  "lip": 8.0,
+  "wheel_d": 610.0,
+  "axle_d": 15.9,
+  "axle_hole": 16.6,
+  "axle_ys": [
+   10.0,
+   40.0,
+   70.0,
+   100.0
+  ],
+  "axle_dz": [
+   -30.0,
+   0.0,
+   30.0
+  ],
+  "axle_use": [
+   70.0,
+   0.0
+  ],
+  "hub": 45.0,
+  "caster_crown": null,
+  "caster_trail": null,
+  "caster_d": null,
+  "arm": "offroad",
+  "caster_in": 8,
+  "caster_out_mm": 66.0,
+  "y_every": 470.0,
+  "y_off": 800.0,
+  "off_base_end": 700.0,
+  "off_bar": [
+   752.0,
+   802.0
+  ],
+  "off_web_y": 758.0,
+  "barrel_od": 38.0,
+  "barrel_len": 64.0,
+  "rear_up": [
+   400.0,
+   448.0
+  ],
+  "front_up": [
+   585.0,
+   625.0
+  ],
+  "y_slot_r": 432.0,
+  "y_slot_f": 605.0,
+  "slot_z": [
+   165.0,
+   340.0
+  ],
+  "arm_dz": 0.0,
+  "paddle": [
+   580.0,
+   650.0
+  ],
+  "sp_bottom": 160.0,
+  "fp_rows": [
+   75.0,
+   100.0,
+   125.0,
+   150.0
+  ],
+  "fp_row_use": 1,
+  "fp_y0": 480.0,
+  "fp_y1": 636.0,
+  "fp_rib": 20.0,
+  "ledge_w": 30.0,
+  "fx_y": 415.0,
+  "rx_y": -42.0,
+  "hoop_r": 45.0,
+  "back_h": 360.0,
+  "recline": [
+   4.0,
+   10.0,
+   16.0
+  ],
+  "recline_default": 10.0,
+  "ear_h": 85.0,
+  "post_w": 50.0,
+  "post_flange": 26.0,
+  "bolt_hole": 8.5,
+  "slot_clear": 0.3,
+  "tab_len": 25.0,
+  "tab_pitch": 95.0,
+  "tab_prot": 1.0,
+  "r_in": 10.0,
+  "r_out": 4.0,
+  "min_hole_area": 900.0,
+  "casters": {
+   "4": {
+    "d": 102.0,
+    "crown": 125.0,
+    "trail": 35.0,
+    "swivel_r": 87.13208364316786
+   },
+   "5": {
+    "d": 127.0,
+    "crown": 150.0,
+    "trail": 40.0,
+    "swivel_r": 104.44256795004611
+   },
+   "6": {
+    "d": 152.0,
+    "crown": 175.0,
+    "trail": 45.0,
+    "swivel_r": 121.80722474467596
+   },
+   "8": {
+    "d": 203.0,
+    "crown": 228.0,
+    "trail": 55.0,
+    "swivel_r": 157.12495027843286
+   }
+  },
+  "CH": 228.0
+ },
+ "files": {
+  "stl_triangles": 24572
+ },
+ "bom": [
+  {
+   "key": "SP",
+   "name": "Side plate",
+   "kit": "frame",
+   "qty": 2,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 3.304,
+   "cut_length_mm": 7372,
+   "pierces": 37,
+   "bbox_mm": [
+    720,
+    466
+   ],
+   "joined_by": "tab-and-slot, welded",
+   "description": "Seat rail, axle grid, post ear, the knee hoop you grab, two slotted front uprights for the caster arm, and the footplate paddle."
+  },
+  {
+   "key": "SL",
+   "name": "Seat ledge",
+   "kit": "frame",
+   "qty": 2,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 0.44,
+   "cut_length_mm": 1272,
+   "pierces": 11,
+   "bbox_mm": [
+    461,
+    35
+   ],
+   "joined_by": "tab-and-slot, welded",
+   "description": "Carries a sling (wrapped and screwed) or a bolt-on seat pan. Stiffens the seat rail against sling pull."
+  },
+  {
+   "key": "RX",
+   "name": "Rear cross plate",
+   "kit": "frame",
+   "qty": 1,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 1.186,
+   "cut_length_mm": 3096,
+   "pierces": 5,
+   "bbox_mm": [
+    420,
+    183
+   ],
+   "joined_by": "tab-and-slot, welded",
+   "description": "Rear shear wall behind the axle grid. Stops below the seat, so nothing presses on the user's back."
+  },
+  {
+   "key": "FX",
+   "name": "Front cross plate",
+   "kit": "frame",
+   "qty": 1,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 2.301,
+   "cut_length_mm": 3793,
+   "pierces": 5,
+   "bbox_mm": [
+    428,
+    329
+   ],
+   "joined_by": "tab-and-slot, welded",
+   "description": "Front shear wall under the seat edge, right behind the rear uprights: takes the caster arms' twist."
+  },
+  {
+   "key": "RX2",
+   "name": "Rear cross plate, back",
+   "kit": "frame",
+   "qty": 1,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 1.186,
+   "cut_length_mm": 3096,
+   "pierces": 5,
+   "bbox_mm": [
+    420,
+    183
+   ],
+   "joined_by": "tab-and-slot, welded",
+   "description": "Closes the rear torsion box with the rear cross plate and two caps."
+  },
+  {
+   "key": "RXT",
+   "name": "Rear box cap",
+   "kit": "frame",
+   "qty": 1,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 0.383,
+   "cut_length_mm": 1249,
+   "pierces": 9,
+   "bbox_mm": [
+    420,
+    32
+   ],
+   "joined_by": "tab-and-slot, welded",
+   "description": "Cap of the rear torsion box."
+  },
+  {
+   "key": "RXB",
+   "name": "Rear box cap",
+   "kit": "frame",
+   "qty": 1,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 0.383,
+   "cut_length_mm": 1249,
+   "pierces": 9,
+   "bbox_mm": [
+    420,
+    32
+   ],
+   "joined_by": "tab-and-slot, welded",
+   "description": "Cap of the rear torsion box."
+  },
+  {
+   "key": "FP",
+   "name": "Footplate",
+   "kit": "frame",
+   "qty": 1,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 1.339,
+   "cut_length_mm": 3361,
+   "pierces": 17,
+   "bbox_mm": [
+    456,
+    156
+   ],
+   "joined_by": "tabs into side-plate paddles + pins (no tools)",
+   "description": "Knock-down: tabs drop into one of 4 slot rows in the side-plate paddles and are pinned outside. Rear corners cut clear of the everyday caster swing."
+  },
+  {
+   "key": "FR",
+   "name": "Footplate rib",
+   "kit": "frame",
+   "qty": 1,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 0.285,
+   "cut_length_mm": 927,
+   "pierces": 1,
+   "bbox_mm": [
+    417,
+    25
+   ],
+   "joined_by": "welded to footplate",
+   "description": "Welded under the footplate across its full width; the footplate and rib lift out together."
+  },
+  {
+   "key": "PW",
+   "name": "Back post",
+   "kit": "frame",
+   "qty": 2,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 0.543,
+   "cut_length_mm": 1569,
+   "pierces": 14,
+   "bbox_mm": [
+    50,
+    420
+   ],
+   "joined_by": "M8 bolts",
+   "description": "Back post. Pivot + 3 recline holes (87/93/99 deg seat-to-back) and 3 height positions."
+  },
+  {
+   "key": "PF",
+   "name": "Back post flange",
+   "kit": "frame",
+   "qty": 2,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 0.248,
+   "cut_length_mm": 898,
+   "pierces": 11,
+   "bbox_mm": [
+    34,
+    251
+   ],
+   "joined_by": "welded to back post",
+   "description": "Makes the post an L-section. Welded to the post."
+  },
+  {
+   "key": "BB",
+   "name": "Back crossbar",
+   "kit": "frame",
+   "qty": 1,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 0.539,
+   "cut_length_mm": 1472,
+   "pierces": 10,
+   "bbox_mm": [
+    436,
+    46
+   ],
+   "joined_by": "M8 bolts",
+   "description": "Ties the posts; carries the backrest strap or board."
+  },
+  {
+   "key": "OB",
+   "name": "Offroad frame, base",
+   "kit": "offroad",
+   "qty": 2,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 0.854,
+   "cut_length_mm": 1187,
+   "pierces": 10,
+   "bbox_mm": [
+    300,
+    94
+   ],
+   "joined_by": "welded into its kit; kit bolts to side plates with 4 \u00d7 M8 per side",
+   "description": "Bolts to the outside of the side plate with four M8 bolts through the two slots. Slide it up or down to suit the caster."
+  },
+  {
+   "key": "OT",
+   "name": "Offroad frame, top",
+   "kit": "offroad",
+   "qty": 1,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 1.47,
+   "cut_length_mm": 4748,
+   "pierces": 33,
+   "bbox_mm": [
+    642,
+    306
+   ],
+   "joined_by": "welded into its kit",
+   "description": "One U-shaped plate: both offroad arms and the bumper bar ahead of the toes. Barrels pass through and are welded."
+  },
+  {
+   "key": "OL",
+   "name": "Offroad frame, bottom",
+   "kit": "offroad",
+   "qty": 1,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 1.47,
+   "cut_length_mm": 4748,
+   "pierces": 33,
+   "bbox_mm": [
+    642,
+    306
+   ],
+   "joined_by": "welded into its kit",
+   "description": "One U-shaped plate: both offroad arms and the bumper bar ahead of the toes. Barrels pass through and are welded."
+  },
+  {
+   "key": "OO",
+   "name": "Offroad frame, outer web",
+   "kit": "offroad",
+   "qty": 2,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 0.334,
+   "cut_length_mm": 820,
+   "pierces": 4,
+   "bbox_mm": [
+    205,
+    66
+   ],
+   "joined_by": "welded into its kit",
+   "description": "Outer wall of each offroad arm."
+  },
+  {
+   "key": "OF",
+   "name": "Offroad frame, bumper web",
+   "kit": "offroad",
+   "qty": 1,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 0.708,
+   "cut_length_mm": 2141,
+   "pierces": 10,
+   "bbox_mm": [
+    506,
+    66
+   ],
+   "joined_by": "welded into its kit",
+   "description": "Web of the bumper bar: makes the bar a channel so a side hit on one caster is shared by both side plates."
+  },
+  {
+   "key": "AB",
+   "name": "Everyday arm, base",
+   "kit": "everyday",
+   "qty": 2,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 0.643,
+   "cut_length_mm": 974,
+   "pierces": 9,
+   "bbox_mm": [
+    225,
+    94
+   ],
+   "joined_by": "welded into its kit; kit bolts to side plates with 4 \u00d7 M8 per side",
+   "description": "Bolts to the outside of the side plate with four M8 bolts through the two slots. Slide it up or down to suit the caster."
+  },
+  {
+   "key": "AT",
+   "name": "Everyday arm, top",
+   "kit": "everyday",
+   "qty": 2,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 0.277,
+   "cut_length_mm": 677,
+   "pierces": 3,
+   "bbox_mm": [
+    107,
+    156
+   ],
+   "joined_by": "welded into its kit",
+   "description": "Holds the caster barrel; the barrel passes through both plates and is welded to each."
+  },
+  {
+   "key": "AL",
+   "name": "Everyday arm, bottom",
+   "kit": "everyday",
+   "qty": 2,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 0.277,
+   "cut_length_mm": 677,
+   "pierces": 3,
+   "bbox_mm": [
+    107,
+    156
+   ],
+   "joined_by": "welded into its kit",
+   "description": "Holds the caster barrel; the barrel passes through both plates and is welded to each."
+  },
+  {
+   "key": "SEAT",
+   "name": "Seat pan (option)",
+   "kit": "option",
+   "qty": 1,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 3.808,
+   "cut_length_mm": 6459,
+   "pierces": 26,
+   "bbox_mm": [
+    418,
+    459
+   ],
+   "joined_by": "bolts (option)",
+   "description": "Bolt-on option: drops onto the ledges and bolts through them. Leave it off for a sling."
+  },
+  {
+   "key": "BP",
+   "name": "Back pan (option)",
+   "kit": "option",
+   "qty": 1,
+   "thickness_mm": 4.0,
+   "mass_each_kg": 2.409,
+   "cut_length_mm": 3255,
+   "pierces": 13,
+   "bbox_mm": [
+    422,
+    243
+   ],
+   "joined_by": "bolts (option)",
+   "description": "Bolt-on option: bolts to the post flanges for a rigid back with foam. Leave it off for a sling back."
+  }
+ ]
+}

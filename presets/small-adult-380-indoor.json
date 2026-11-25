@@ -1,0 +1,2 @@
+{"_note": "Geometry-checked only (not strength-analysed): narrower, shorter seat with 5 in casters for indoor use.",
+ "params": {"seat_width": 380, "seat_depth": 400, "seat_height_front": 470, "seat_height_rear": 430, "back_height": 340, "caster_kit": "everyday", "caster_size": 5, "footplate_row": 2}}

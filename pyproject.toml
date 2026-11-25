@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flatpack-wheelchair"
+version = "0.4.0"
+description = "Parametric flat-pack plate-steel wheelchair frame (rev D): DXF cut files, validation and checks"
+readme = "README.md"
+license = {text = "MIT (code); CC BY 4.0 (docs and drawings)"}
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "shapely>=2.1", "ezdxf>=1.1", "pillow>=10.0"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["flatpack_wheelchair"]
